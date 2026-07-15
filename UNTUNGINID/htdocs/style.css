@@ -1,0 +1,50 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; }
+body { background-color: #fcfcfc; color: #333; }
+a { text-decoration: none; }
+
+/* Navbar */
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 15px 5%; background: #fff; border-bottom: 1px solid #eaeaea; position: sticky; top: 0; z-index: 100; }
+.logo { font-weight: bold; font-size: 1.5rem; color: #111; }
+.nav-center a { color: #555; margin: 0 15px; font-weight: 500; }
+.nav-center a:hover { color: #111; }
+.nav-right { display: flex; gap: 15px; align-items: center; }
+
+/* Buttons */
+.btn { padding: 8px 20px; border-radius: 8px; font-weight: 600; cursor: pointer; border: none; display: inline-block; }
+.btn-outline { border: 1px solid #ddd; background: transparent; color: #333; }
+.btn-outline:hover { background: #f5f5f5; }
+.btn-primary { background: #111; color: #fff; }
+.btn-primary:hover { background: #333; }
+
+/* Layout Grid */
+.section-container { padding: 60px 5%; }
+.section-container h2 { font-size: 2rem; margin-bottom: 10px; }
+.grid-container { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 25px; margin-top: 30px; }
+
+/* Cards */
+.card { background: #fff; border: 1px solid #eee; border-radius: 12px; padding: 25px; box-shadow: 0 4px 6px rgba(0,0,0,0.01); transition: transform 0.2s; }
+.card:hover { transform: translateY(-5px); box-shadow: 0 6px 15px rgba(0,0,0,0.04); }
+.card-icon { font-size: 2.5rem; background: #f9f9f9; display: inline-block; padding: 15px; border-radius: 10px; margin-bottom: 15px; }
+.card-footer { display: flex; justify-content: space-between; align-items: center; margin-top: 20px; }
+
+/* Login Form */
+.login-container { max-width: 400px; margin: 80px auto; background: #fff; padding: 40px; border-radius: 12px; border: 1px solid #eee; box-shadow: 0 4px 12px rgba(0,0,0,0.03); }
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; margin-bottom: 8px; font-weight: 500; }
+.form-group input { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; outline: none; }
+.alert { padding: 12px; background: #f8d7da; color: #721c24; border-radius: 6px; margin-bottom: 20px; font-size: 0.9rem; }
+.rapid-access { margin-top: 25px; padding: 15px; background: #f9f9f9; border: 1px dashed #ccc; border-radius: 8px; font-size: 0.85rem; line-height: 1.5; }
+
+/* Layout Admin */
+.admin-layout { display: flex; min-height: 100vh; }
+.sidebar { width: 260px; background: #111; color: #fff; padding: 30px 20px; position: fixed; height: 100vh; }
+.sidebar h3 { margin-bottom: 35px; padding-left: 10px; }
+.sidebar a { color: #aaa; display: block; padding: 12px 15px; border-radius: 8px; margin-bottom: 8px; font-weight: 500; }
+.sidebar a.active, .sidebar a:hover { background: #222; color: #fff; }
+.main-content { flex: 1; padding: 40px; background: #f9f9f9; margin-left: 260px; }
+
+/* Tabel Admin */
+.admin-table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 10px; overflow: hidden; border: 1px solid #eee; margin-top: 25px; box-shadow: 0 2px 5px rgba(0,0,0,0.01); }
+.admin-table th, .admin-table td { padding: 15px; text-align: left; border-bottom: 1px solid #eee; }
+.admin-table th { background: #f8f9fa; font-weight: 600; color: #555; }
+.btn-action { padding: 6px 12px; border-radius: 6px; border: none; cursor: pointer; color: #fff; font-size: 0.85rem; font-weight: 500; margin-right: 5px; }
